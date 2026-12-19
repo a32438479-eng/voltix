@@ -1,0 +1,13 @@
+{
+  "name": "voltix-top-up",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VOLTIX TOP-UP user site and admin panel",
+  "main": "start.js",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
